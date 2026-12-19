@@ -1,0 +1,12 @@
+{
+  "name": "quran-reader-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Quran-Reader-App — imported with NEXUS Studio",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve .",
+    "build": "echo \"Static site — no build step needed\""
+  },
+  "dependencies": {}
+}
